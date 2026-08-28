@@ -4,9 +4,7 @@
 
 ### Infrastructure
 
-#### Joliet
-
-* [LXD/LXC](Joliet-LXD-LXC.md)
+#### [Joliet](Infra-Joliet.md)
 
 ### Other
 
