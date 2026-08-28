@@ -11,6 +11,16 @@
 - [ ] $ `sudo usermod -aG lxd $USER`
 - [ ] $ `newgrp lxd`
 - [ ] $ `sudo lxd init`
-- [ ] $ `lxc launch ubuntu:24.04` _mycontainer_
+
+## Use:
+
+- $ `lxc launch ubuntu:24.04` _mycontainer_
+- $ `lxc launch ubuntu:24.04` _myvm_ `--vm`
+- $ `lxc shell` _mycontainer_
+- $ `lxc list`
+
+
+
+
 
 
