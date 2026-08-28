@@ -10,6 +10,11 @@
 - [ ] $ `sudo systemctl enable --now ssh`
 - [ ] $ `sudo ufw allow ssh`
 - [ ] $ `sudo ufw reload`
+- Edit `/etc/ssh/sshd_config`
+  - PermitRootLogin no _Maybe--why?_
+  - port 2219
+  - Then, $ `sudo systemctl restart ssh`
+
 
 ## Install & Configure
 
